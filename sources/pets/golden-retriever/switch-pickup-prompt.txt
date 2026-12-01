@@ -1,0 +1,10 @@
+Use case: stylized-concept. Asset: a custom animation sprite strip for the existing anime golden retriever pet. Image 1 is the exact canonical dog identity; image 2 is the approved shape/style/proportions and mint bone mouth-hold reference; image 3 is the exact mint-teal bone toy design.
+Create ONE HORIZONTAL ROW of EXACTLY SIX complete, separated full-body poses of this SAME golden retriever, left to right. Honey-gold coat, cream chest and muzzle, soft floppy ears, warm brown anime eyes, fluffy feathered golden tail. Preserve the reference's clean dark blue-gray outlines, soft pastel cel shading and lavender shadows.
+Sequence, very specifically:
+1) Standing in full side profile facing SCREEN-RIGHT, four feet grounded, head angled slightly down watching the floor, NO TOY.
+2) Same right-facing body, feet and scale, bends neck and lowers muzzle almost to the paw baseline, slightly open mouth ready to pick up, NO TOY.
+3) Same low muzzle position, jaws visibly grip the CENTER of the mint bone, bone attached to mouth and only just above the paw baseline. This is the pickup-contact pose, not a high head pose.
+4) Same right-facing body, raises head to normal chest/head height while firmly holding the same small mint bone by its center.
+5) Turns into front-right three-quarter view, still holding same bone.
+6) Sits front-facing, happily holding the same bone in mouth.
+Keep head size, body size and paw baseline consistent through all six; the low head changes neck pose, not character scale. First two poses have no toy; exactly one attached bone in each of last four. Bone width about muzzle width in side view, same as the approved mouth-hold reference. Include complete ears, muzzle, tail and paws in every pose. Wide gaps between all six figures, generous outer margins. Flat solid magenta #FF00FF background only. No floor lines or shadows, motion effects, humans, bed, text, numbers, panel borders or labels. A wide 3:1 image is suitable; all SIX poses must fit on ONE horizontal line, never a grid.

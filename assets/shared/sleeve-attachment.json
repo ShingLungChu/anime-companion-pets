@@ -1,0 +1,21 @@
+{
+  "revision": 2,
+  "source": "sleeve-short.png",
+  "source_size": [
+    600,
+    420
+  ],
+  "fixed_uniform_scale": 0.19,
+  "rotation_degrees": -25,
+  "seam_source_anchor": [
+    27,
+    65
+  ],
+  "entry_edge": "right",
+  "outgoing_pet_center": [
+    520,
+    338
+  ],
+  "rule": "Use a short cropped fabric section with a fixed uniform scale. Never scale its length to cross the viewport. The far end is intentionally clipped at the first-person right edge.",
+  "fade": "Composite neutral and petting views onto identical opaque backgrounds before blending."
+}

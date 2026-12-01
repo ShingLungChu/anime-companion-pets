@@ -1,0 +1,91 @@
+{
+  "version": 2,
+  "duration_seconds": 7.2,
+  "fps": 20,
+  "loop": false,
+  "toy_landing": [
+    320,
+    320
+  ],
+  "events": [
+    {
+      "at": 0,
+      "action": "compact first-person hand holds toy at bottom foreground"
+    },
+    {
+      "at": 0.35,
+      "action": "gentle toss, entirely visible arc toward center"
+    },
+    {
+      "at": 0.5,
+      "action": "both dogs approach center from opposite sides"
+    },
+    {
+      "at": 0.95,
+      "action": "toy lands at screen center with small settling bounce"
+    },
+    {
+      "at": 1.4,
+      "action": "incoming dog approaches toy, outgoing waits beside it"
+    },
+    {
+      "at": 1.65,
+      "action": "incoming dog lowers open mouth toward toy"
+    },
+    {
+      "at": 1.95,
+      "action": "exactly one toy moves from ground layer to attached mouth pose"
+    },
+    {
+      "at": 2.2,
+      "action": "incoming dog raises head with toy"
+    },
+    {
+      "at": 2.45,
+      "action": "incoming dog turns toward viewer"
+    },
+    {
+      "at": 2.95,
+      "action": "dogs step apart within viewport"
+    },
+    {
+      "at": 3.8,
+      "action": "short first-person right hand gently pets outgoing dog at right foreground"
+    },
+    {
+      "at": 4.7,
+      "action": "hand withdrawn"
+    },
+    {
+      "at": 4.95,
+      "action": "outgoing dog takes short calm steps, always inside viewport"
+    },
+    {
+      "at": 5.55,
+      "action": "outgoing dog fades only after taking farewell steps"
+    },
+    {
+      "at": 6.1,
+      "action": "selected pet holds toy, transition commits"
+    }
+  ],
+  "native_atlas_changed": false,
+  "pair_count": 12,
+  "layer_cell": [
+    192,
+    208
+  ],
+  "petting_sleeve": {
+    "source_crop": [
+      0,
+      0,
+      600,
+      420
+    ],
+    "fixed_scale": 0.19,
+    "rotation_degrees": -25,
+    "outgoing_pet_center": 520,
+    "entry_edge": "right",
+    "no_length_stretch": true
+  }
+}

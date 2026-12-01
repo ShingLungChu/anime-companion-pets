@@ -1,0 +1,28 @@
+{
+  "idle_sleep": {
+    "frames": 6,
+    "durations_ms": [
+      900,
+      800,
+      800,
+      900,
+      500,
+      1100
+    ],
+    "loop": true
+  },
+  "waiting_response": {
+    "frames": 6,
+    "durations_ms": [
+      240,
+      160,
+      160,
+      160,
+      200,
+      800
+    ],
+    "loop": true,
+    "pause_after_request_ms": 800
+  },
+  "native_compatibility": "The sprite grid and frame counts remain v2. The host chooses native state timing; these longer timings apply in an integrating player."
+}

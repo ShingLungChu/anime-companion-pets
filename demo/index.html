@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>四只小伙伴 · 宠物素材预览</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="pet-player.js" defer></script>
+  <script src="demo.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到预览</a>
+  <div class="page">
+    <header>
+      <p class="eyebrow">COMPANION PETS / 素材预览</p>
+      <h1>四只小伙伴，<br class="mobile-break">各有小脾气。</h1>
+      <p class="intro">选择一只狗狗，看看它如何休息、思考和向你请求回应。</p>
+    </header>
+
+    <main id="main">
+      <section class="pet-section" aria-labelledby="pet-heading">
+        <div class="section-heading">
+          <h2 id="pet-heading">认识你的伙伴</h2>
+          <span class="quiet-label">单宠动作</span>
+        </div>
+        <div class="pet-choices" role="group" aria-label="选择宠物">
+          <button class="pet-choice" type="button" data-pet="border-collie" aria-pressed="true"><strong>墨墨</strong><span>边牧</span></button>
+          <button class="pet-choice" type="button" data-pet="schnauzer" aria-pressed="false"><strong>胡椒</strong><span>雪纳瑞</span></button>
+          <button class="pet-choice" type="button" data-pet="golden-retriever" aria-pressed="false"><strong>暖暖</strong><span>金毛</span></button>
+          <button class="pet-choice" type="button" data-pet="husky" aria-pressed="false"><strong>冰冰</strong><span>哈士奇</span></button>
+        </div>
+
+        <div class="pet-panel">
+          <div class="stage">
+            <span class="stage-caption" id="pet-caption">墨墨 · 边牧</span>
+            <canvas id="pet-canvas" width="384" height="416" role="img" aria-label="墨墨在狗窝里睡觉">你的浏览器不支持画布。可查看仓库中的 GIF 和 MP4 预览。</canvas>
+            <span class="stage-footnote">一点陪伴，刚刚好。</span>
+          </div>
+          <div class="controls">
+            <label for="state">现在做什么</label>
+            <select id="state">
+              <option value="idle">在狗窝里睡觉</option>
+              <option value="waiting">转圈、轻跳，请你回应</option>
+              <option value="running">认真思考</option>
+              <option value="review">检查完成的工作</option>
+              <option value="waving">挥爪打招呼</option>
+              <option value="jumping">开心地跳一下</option>
+              <option value="running-right">向右跑</option>
+              <option value="running-left">向左跑</option>
+              <option value="failed">遇到一点小挫折</option>
+              <option value="look">看看周围</option>
+            </select>
+            <div id="look-controls" hidden>
+              <label for="look-direction">望向哪里</label>
+              <select id="look-direction">
+                <option value="0">正上方</option><option value="1">右上 · 偏上</option>
+                <option value="2">右上方</option><option value="3">右上 · 偏右</option>
+                <option value="4">正右方</option><option value="5">右下 · 偏右</option>
+                <option value="6">右下方</option><option value="7">右下 · 偏下</option>
+                <option value="8">正下方</option><option value="9">左下 · 偏下</option>
+                <option value="10">左下方</option><option value="11">左下 · 偏左</option>
+                <option value="12">正左方</option><option value="13">左上 · 偏左</option>
+                <option value="14">左上方</option><option value="15">左上 · 偏上</option>
+              </select>
+            </div>
+            <p class="state-description" id="state-description">蜷在柔软的狗窝里，安静呼吸，偶尔动动耳朵。</p>
+            <button id="play-toggle" class="primary" type="button">暂停动作</button>
+            <p id="playback-status" class="status" role="status" aria-live="polite">正在加载墨墨…</p>
+            <p class="motion-note" id="motion-note" hidden>已遵循系统“减少动态效果”设置。点击播放可查看动作。</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="transition-section" aria-labelledby="transition-heading">
+        <div class="section-heading">
+          <h2 id="transition-heading">把玩具交给新伙伴</h2>
+          <span class="quiet-label">切换视频 · 7.2 秒</span>
+        </div>
+        <p class="section-intro">一起追到中间，叼起玩具；轻轻摸摸旧伙伴的头，再和新伙伴继续相处。</p>
+        <div class="transition-controls">
+          <div><label for="from-pet">旧伙伴</label><select id="from-pet"></select></div>
+          <span class="direction-arrow" aria-hidden="true">→</span>
+          <div><label for="to-pet">新伙伴</label><select id="to-pet"></select></div>
+          <button id="play-transition" type="button" class="secondary">播放切换</button>
+        </div>
+        <video id="transition-video" controls playsinline preload="metadata" aria-label="边牧墨墨切换为哈士奇冰冰的动画视频" width="640" height="400"></video>
+        <p id="transition-status" class="status" role="status" aria-live="polite">选择一组伙伴，点击播放。</p>
+        <p class="caption">这里播放的是动画视频。接入实际应用时，需要单独实现双宠转场播放器。</p>
+      </section>
+    </main>
+
+    <footer>
+      <span>本地素材 · 无需账号或 API 密钥</span>
+      <nav aria-label="项目文档"><a href="../docs/player-integration.md">接入说明</a><a href="../docs/platform-compatibility.md">平台兼容性</a></nav>
+    </footer>
+  </div>
+</body>
+</html>

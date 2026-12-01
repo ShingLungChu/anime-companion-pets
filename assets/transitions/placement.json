@@ -1,0 +1,75 @@
+{
+  "canvas": [
+    640,
+    400
+  ],
+  "toy_ground": [
+    320,
+    320
+  ],
+  "initial_centers": {
+    "outgoing": 500,
+    "incoming": 140
+  },
+  "outgoing_chase_destination": 425,
+  "outgoing_petting_center": 520,
+  "outgoing_farewell_max_center": 545,
+  "selected_pet_final_center": 305,
+  "incoming_pickup_by_breed": {
+    "schnauzer": {
+      "x": 281.0,
+      "baseline": 335.5,
+      "toy_local_center": [
+        135.0,
+        187.5
+      ],
+      "toy_screen_center": [
+        320,
+        320
+      ]
+    },
+    "golden-retriever": {
+      "x": 278.5,
+      "baseline": 336.0,
+      "toy_local_center": [
+        137.5,
+        187.0
+      ],
+      "toy_screen_center": [
+        320,
+        320
+      ]
+    },
+    "husky": {
+      "x": 282.0,
+      "baseline": 332.0,
+      "toy_local_center": [
+        134.0,
+        191.0
+      ],
+      "toy_screen_center": [
+        320,
+        320
+      ]
+    },
+    "border-collie": {
+      "x": 274.5,
+      "baseline": 331.0,
+      "toy_local_center": [
+        141.5,
+        192.0
+      ],
+      "toy_screen_center": [
+        320,
+        320
+      ]
+    }
+  },
+  "all_canine_pixels_inside": [
+    12,
+    45,
+    628,
+    367
+  ],
+  "final_departure": "short calm steps followed by fade while the complete dog remains in view"
+}

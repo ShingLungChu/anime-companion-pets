@@ -1,0 +1,1923 @@
+{
+  "schema_version": 1,
+  "name": "anime-companion-pets",
+  "asset_version": "2.0.0",
+  "description": "四款日漫犬类陪伴宠物：透明精灵图、独立转场图层与动画预览。",
+  "generator": "built-in image_gen",
+  "atlas": {
+    "columns": 8,
+    "rows": 11,
+    "cell_width": 192,
+    "cell_height": 208,
+    "width": 1536,
+    "height": 2288,
+    "populated_frames": 73
+  },
+  "states": [
+    {
+      "id": "idle",
+      "row": 0,
+      "frames": 6,
+      "label": "狗窝睡眠",
+      "durations_ms": [
+        900,
+        800,
+        800,
+        900,
+        500,
+        1100
+      ],
+      "loop": true
+    },
+    {
+      "id": "running-right",
+      "row": 1,
+      "frames": 8,
+      "label": "向右奔跑",
+      "durations_ms": [
+        120,
+        120,
+        120,
+        120,
+        120,
+        120,
+        120,
+        220
+      ],
+      "loop": true
+    },
+    {
+      "id": "running-left",
+      "row": 2,
+      "frames": 8,
+      "label": "向左奔跑",
+      "durations_ms": [
+        120,
+        120,
+        120,
+        120,
+        120,
+        120,
+        120,
+        220
+      ],
+      "loop": true
+    },
+    {
+      "id": "waving",
+      "row": 3,
+      "frames": 4,
+      "label": "挥爪问候",
+      "durations_ms": [
+        140,
+        140,
+        140,
+        280
+      ],
+      "loop": false
+    },
+    {
+      "id": "jumping",
+      "row": 4,
+      "frames": 5,
+      "label": "跳跃",
+      "durations_ms": [
+        140,
+        140,
+        140,
+        140,
+        280
+      ],
+      "loop": false
+    },
+    {
+      "id": "failed",
+      "row": 5,
+      "frames": 8,
+      "label": "遇到困难",
+      "durations_ms": [
+        140,
+        140,
+        140,
+        140,
+        140,
+        140,
+        140,
+        240
+      ],
+      "loop": true
+    },
+    {
+      "id": "waiting",
+      "row": 6,
+      "frames": 6,
+      "label": "等待回应",
+      "durations_ms": [
+        240,
+        160,
+        160,
+        160,
+        200,
+        800
+      ],
+      "loop": true
+    },
+    {
+      "id": "running",
+      "row": 7,
+      "frames": 6,
+      "label": "工作思考",
+      "durations_ms": [
+        120,
+        120,
+        120,
+        120,
+        120,
+        220
+      ],
+      "loop": true
+    },
+    {
+      "id": "review",
+      "row": 8,
+      "frames": 6,
+      "label": "检查结果",
+      "durations_ms": [
+        150,
+        150,
+        150,
+        150,
+        150,
+        280
+      ],
+      "loop": true
+    },
+    {
+      "id": "look-row-9",
+      "row": 9,
+      "frames": 8,
+      "label": "视线 0°–157.5°",
+      "durations_ms": [
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150
+      ],
+      "loop": true
+    },
+    {
+      "id": "look-row-10",
+      "row": 10,
+      "frames": 8,
+      "label": "视线 180°–337.5°",
+      "durations_ms": [
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150,
+        150
+      ],
+      "loop": true
+    }
+  ],
+  "look_directions": [
+    {
+      "degrees": 0.0,
+      "row": 9,
+      "column": 0
+    },
+    {
+      "degrees": 22.5,
+      "row": 9,
+      "column": 1
+    },
+    {
+      "degrees": 45.0,
+      "row": 9,
+      "column": 2
+    },
+    {
+      "degrees": 67.5,
+      "row": 9,
+      "column": 3
+    },
+    {
+      "degrees": 90.0,
+      "row": 9,
+      "column": 4
+    },
+    {
+      "degrees": 112.5,
+      "row": 9,
+      "column": 5
+    },
+    {
+      "degrees": 135.0,
+      "row": 9,
+      "column": 6
+    },
+    {
+      "degrees": 157.5,
+      "row": 9,
+      "column": 7
+    },
+    {
+      "degrees": 180.0,
+      "row": 10,
+      "column": 0
+    },
+    {
+      "degrees": 202.5,
+      "row": 10,
+      "column": 1
+    },
+    {
+      "degrees": 225.0,
+      "row": 10,
+      "column": 2
+    },
+    {
+      "degrees": 247.5,
+      "row": 10,
+      "column": 3
+    },
+    {
+      "degrees": 270.0,
+      "row": 10,
+      "column": 4
+    },
+    {
+      "degrees": 292.5,
+      "row": 10,
+      "column": 5
+    },
+    {
+      "degrees": 315.0,
+      "row": 10,
+      "column": 6
+    },
+    {
+      "degrees": 337.5,
+      "row": 10,
+      "column": 7
+    }
+  ],
+  "pets": [
+    {
+      "slug": "border-collie",
+      "name": "墨墨",
+      "breed": "边牧",
+      "spritesheet": {
+        "path": "assets/pets/border-collie/spritesheet.png",
+        "sha256": "ef2f3e1705d669c86e013e8caf00b36e9a14b98afa9e4da1eae3df3dcebf92c5",
+        "bytes": 2258841,
+        "width": 1536,
+        "height": 2288
+      },
+      "layout": "assets/pets/border-collie/layout.json",
+      "playback_timing": "assets/pets/border-collie/playback-timing.json",
+      "layers": {
+        "switch-pickup": {
+          "strip": "assets/pets/border-collie/switch-layers/switch-pickup.png",
+          "frames": [
+            "assets/pets/border-collie/switch-layers/switch-pickup/00.png",
+            "assets/pets/border-collie/switch-layers/switch-pickup/01.png",
+            "assets/pets/border-collie/switch-layers/switch-pickup/02.png",
+            "assets/pets/border-collie/switch-layers/switch-pickup/03.png",
+            "assets/pets/border-collie/switch-layers/switch-pickup/04.png",
+            "assets/pets/border-collie/switch-layers/switch-pickup/05.png"
+          ],
+          "frame_count": 6,
+          "cell_width": 192,
+          "cell_height": 208
+        },
+        "switch-retrieve": {
+          "strip": "assets/pets/border-collie/switch-layers/switch-retrieve.png",
+          "frames": [
+            "assets/pets/border-collie/switch-layers/switch-retrieve/00.png",
+            "assets/pets/border-collie/switch-layers/switch-retrieve/01.png",
+            "assets/pets/border-collie/switch-layers/switch-retrieve/02.png",
+            "assets/pets/border-collie/switch-layers/switch-retrieve/03.png",
+            "assets/pets/border-collie/switch-layers/switch-retrieve/04.png",
+            "assets/pets/border-collie/switch-layers/switch-retrieve/05.png",
+            "assets/pets/border-collie/switch-layers/switch-retrieve/06.png",
+            "assets/pets/border-collie/switch-layers/switch-retrieve/07.png"
+          ],
+          "frame_count": 8,
+          "cell_width": 192,
+          "cell_height": 208
+        },
+        "switch-farewell": {
+          "strip": "assets/pets/border-collie/switch-layers/switch-farewell.png",
+          "frames": [
+            "assets/pets/border-collie/switch-layers/switch-farewell/00.png",
+            "assets/pets/border-collie/switch-layers/switch-farewell/01.png",
+            "assets/pets/border-collie/switch-layers/switch-farewell/02.png",
+            "assets/pets/border-collie/switch-layers/switch-farewell/03.png",
+            "assets/pets/border-collie/switch-layers/switch-farewell/04.png",
+            "assets/pets/border-collie/switch-layers/switch-farewell/05.png",
+            "assets/pets/border-collie/switch-layers/switch-farewell/06.png",
+            "assets/pets/border-collie/switch-layers/switch-farewell/07.png"
+          ],
+          "frame_count": 8,
+          "cell_width": 192,
+          "cell_height": 208
+        }
+      },
+      "previews": {
+        "sleep": "previews/pets/border-collie/sleep-loop.gif",
+        "waiting": "previews/pets/border-collie/waiting-loop.gif",
+        "look": "previews/pets/border-collie/look-loop.gif"
+      },
+      "sources": {
+        "canonical": "sources/pets/border-collie/canonical-identity.png",
+        "prompt_set": "sources/pets/border-collie/prompt-set.json",
+        "strips": {
+          "canonical-identity": "sources/pets/border-collie/canonical-identity.png",
+          "idle": "sources/pets/border-collie/idle.png",
+          "switch-farewell": "sources/pets/border-collie/switch-farewell.png",
+          "switch-pickup": "sources/pets/border-collie/switch-pickup.png",
+          "switch-retrieve": "sources/pets/border-collie/switch-retrieve.png",
+          "waiting": "sources/pets/border-collie/waiting.png"
+        }
+      }
+    },
+    {
+      "slug": "schnauzer",
+      "name": "胡椒",
+      "breed": "雪纳瑞",
+      "spritesheet": {
+        "path": "assets/pets/schnauzer/spritesheet.png",
+        "sha256": "56f64ece0c355002780ca395df381f36441fedb22e44988403be9916b6e94d23",
+        "bytes": 2266603,
+        "width": 1536,
+        "height": 2288
+      },
+      "layout": "assets/pets/schnauzer/layout.json",
+      "playback_timing": "assets/pets/schnauzer/playback-timing.json",
+      "layers": {
+        "switch-pickup": {
+          "strip": "assets/pets/schnauzer/switch-layers/switch-pickup.png",
+          "frames": [
+            "assets/pets/schnauzer/switch-layers/switch-pickup/00.png",
+            "assets/pets/schnauzer/switch-layers/switch-pickup/01.png",
+            "assets/pets/schnauzer/switch-layers/switch-pickup/02.png",
+            "assets/pets/schnauzer/switch-layers/switch-pickup/03.png",
+            "assets/pets/schnauzer/switch-layers/switch-pickup/04.png",
+            "assets/pets/schnauzer/switch-layers/switch-pickup/05.png"
+          ],
+          "frame_count": 6,
+          "cell_width": 192,
+          "cell_height": 208
+        },
+        "switch-retrieve": {
+          "strip": "assets/pets/schnauzer/switch-layers/switch-retrieve.png",
+          "frames": [
+            "assets/pets/schnauzer/switch-layers/switch-retrieve/00.png",
+            "assets/pets/schnauzer/switch-layers/switch-retrieve/01.png",
+            "assets/pets/schnauzer/switch-layers/switch-retrieve/02.png",
+            "assets/pets/schnauzer/switch-layers/switch-retrieve/03.png",
+            "assets/pets/schnauzer/switch-layers/switch-retrieve/04.png",
+            "assets/pets/schnauzer/switch-layers/switch-retrieve/05.png",
+            "assets/pets/schnauzer/switch-layers/switch-retrieve/06.png",
+            "assets/pets/schnauzer/switch-layers/switch-retrieve/07.png"
+          ],
+          "frame_count": 8,
+          "cell_width": 192,
+          "cell_height": 208
+        },
+        "switch-farewell": {
+          "strip": "assets/pets/schnauzer/switch-layers/switch-farewell.png",
+          "frames": [
+            "assets/pets/schnauzer/switch-layers/switch-farewell/00.png",
+            "assets/pets/schnauzer/switch-layers/switch-farewell/01.png",
+            "assets/pets/schnauzer/switch-layers/switch-farewell/02.png",
+            "assets/pets/schnauzer/switch-layers/switch-farewell/03.png",
+            "assets/pets/schnauzer/switch-layers/switch-farewell/04.png",
+            "assets/pets/schnauzer/switch-layers/switch-farewell/05.png",
+            "assets/pets/schnauzer/switch-layers/switch-farewell/06.png",
+            "assets/pets/schnauzer/switch-layers/switch-farewell/07.png"
+          ],
+          "frame_count": 8,
+          "cell_width": 192,
+          "cell_height": 208
+        }
+      },
+      "previews": {
+        "sleep": "previews/pets/schnauzer/sleep-loop.gif",
+        "waiting": "previews/pets/schnauzer/waiting-loop.gif",
+        "look": "previews/pets/schnauzer/look-loop.gif"
+      },
+      "sources": {
+        "canonical": "sources/pets/schnauzer/canonical-identity.png",
+        "prompt_set": "sources/pets/schnauzer/prompt-set.json",
+        "strips": {
+          "canonical-identity": "sources/pets/schnauzer/canonical-identity.png",
+          "idle": "sources/pets/schnauzer/idle.png",
+          "switch-farewell": "sources/pets/schnauzer/switch-farewell.png",
+          "switch-pickup": "sources/pets/schnauzer/switch-pickup.png",
+          "switch-retrieve": "sources/pets/schnauzer/switch-retrieve.png",
+          "waiting": "sources/pets/schnauzer/waiting.png"
+        }
+      }
+    },
+    {
+      "slug": "golden-retriever",
+      "name": "暖暖",
+      "breed": "金毛",
+      "spritesheet": {
+        "path": "assets/pets/golden-retriever/spritesheet.png",
+        "sha256": "27577e20da07e2f7885e3be506e48a06482b977c77c0e878158e668941774aea",
+        "bytes": 2383964,
+        "width": 1536,
+        "height": 2288
+      },
+      "layout": "assets/pets/golden-retriever/layout.json",
+      "playback_timing": "assets/pets/golden-retriever/playback-timing.json",
+      "layers": {
+        "switch-pickup": {
+          "strip": "assets/pets/golden-retriever/switch-layers/switch-pickup.png",
+          "frames": [
+            "assets/pets/golden-retriever/switch-layers/switch-pickup/00.png",
+            "assets/pets/golden-retriever/switch-layers/switch-pickup/01.png",
+            "assets/pets/golden-retriever/switch-layers/switch-pickup/02.png",
+            "assets/pets/golden-retriever/switch-layers/switch-pickup/03.png",
+            "assets/pets/golden-retriever/switch-layers/switch-pickup/04.png",
+            "assets/pets/golden-retriever/switch-layers/switch-pickup/05.png"
+          ],
+          "frame_count": 6,
+          "cell_width": 192,
+          "cell_height": 208
+        },
+        "switch-retrieve": {
+          "strip": "assets/pets/golden-retriever/switch-layers/switch-retrieve.png",
+          "frames": [
+            "assets/pets/golden-retriever/switch-layers/switch-retrieve/00.png",
+            "assets/pets/golden-retriever/switch-layers/switch-retrieve/01.png",
+            "assets/pets/golden-retriever/switch-layers/switch-retrieve/02.png",
+            "assets/pets/golden-retriever/switch-layers/switch-retrieve/03.png",
+            "assets/pets/golden-retriever/switch-layers/switch-retrieve/04.png",
+            "assets/pets/golden-retriever/switch-layers/switch-retrieve/05.png",
+            "assets/pets/golden-retriever/switch-layers/switch-retrieve/06.png",
+            "assets/pets/golden-retriever/switch-layers/switch-retrieve/07.png"
+          ],
+          "frame_count": 8,
+          "cell_width": 192,
+          "cell_height": 208
+        },
+        "switch-farewell": {
+          "strip": "assets/pets/golden-retriever/switch-layers/switch-farewell.png",
+          "frames": [
+            "assets/pets/golden-retriever/switch-layers/switch-farewell/00.png",
+            "assets/pets/golden-retriever/switch-layers/switch-farewell/01.png",
+            "assets/pets/golden-retriever/switch-layers/switch-farewell/02.png",
+            "assets/pets/golden-retriever/switch-layers/switch-farewell/03.png",
+            "assets/pets/golden-retriever/switch-layers/switch-farewell/04.png",
+            "assets/pets/golden-retriever/switch-layers/switch-farewell/05.png",
+            "assets/pets/golden-retriever/switch-layers/switch-farewell/06.png",
+            "assets/pets/golden-retriever/switch-layers/switch-farewell/07.png"
+          ],
+          "frame_count": 8,
+          "cell_width": 192,
+          "cell_height": 208
+        }
+      },
+      "previews": {
+        "sleep": "previews/pets/golden-retriever/sleep-loop.gif",
+        "waiting": "previews/pets/golden-retriever/waiting-loop.gif",
+        "look": "previews/pets/golden-retriever/look-loop.gif"
+      },
+      "sources": {
+        "canonical": "sources/pets/golden-retriever/canonical-identity.png",
+        "prompt_set": "sources/pets/golden-retriever/prompt-set.json",
+        "strips": {
+          "canonical-identity": "sources/pets/golden-retriever/canonical-identity.png",
+          "idle": "sources/pets/golden-retriever/idle.png",
+          "switch-farewell": "sources/pets/golden-retriever/switch-farewell.png",
+          "switch-pickup": "sources/pets/golden-retriever/switch-pickup.png",
+          "switch-retrieve": "sources/pets/golden-retriever/switch-retrieve.png",
+          "waiting": "sources/pets/golden-retriever/waiting.png"
+        }
+      }
+    },
+    {
+      "slug": "husky",
+      "name": "冰冰",
+      "breed": "哈士奇",
+      "spritesheet": {
+        "path": "assets/pets/husky/spritesheet.png",
+        "sha256": "eecbe5417892a108652be6967179eaf020ebb9836aa813ae2b741bb52d52ca71",
+        "bytes": 2271958,
+        "width": 1536,
+        "height": 2288
+      },
+      "layout": "assets/pets/husky/layout.json",
+      "playback_timing": "assets/pets/husky/playback-timing.json",
+      "layers": {
+        "switch-pickup": {
+          "strip": "assets/pets/husky/switch-layers/switch-pickup.png",
+          "frames": [
+            "assets/pets/husky/switch-layers/switch-pickup/00.png",
+            "assets/pets/husky/switch-layers/switch-pickup/01.png",
+            "assets/pets/husky/switch-layers/switch-pickup/02.png",
+            "assets/pets/husky/switch-layers/switch-pickup/03.png",
+            "assets/pets/husky/switch-layers/switch-pickup/04.png",
+            "assets/pets/husky/switch-layers/switch-pickup/05.png"
+          ],
+          "frame_count": 6,
+          "cell_width": 192,
+          "cell_height": 208
+        },
+        "switch-retrieve": {
+          "strip": "assets/pets/husky/switch-layers/switch-retrieve.png",
+          "frames": [
+            "assets/pets/husky/switch-layers/switch-retrieve/00.png",
+            "assets/pets/husky/switch-layers/switch-retrieve/01.png",
+            "assets/pets/husky/switch-layers/switch-retrieve/02.png",
+            "assets/pets/husky/switch-layers/switch-retrieve/03.png",
+            "assets/pets/husky/switch-layers/switch-retrieve/04.png",
+            "assets/pets/husky/switch-layers/switch-retrieve/05.png",
+            "assets/pets/husky/switch-layers/switch-retrieve/06.png",
+            "assets/pets/husky/switch-layers/switch-retrieve/07.png"
+          ],
+          "frame_count": 8,
+          "cell_width": 192,
+          "cell_height": 208
+        },
+        "switch-farewell": {
+          "strip": "assets/pets/husky/switch-layers/switch-farewell.png",
+          "frames": [
+            "assets/pets/husky/switch-layers/switch-farewell/00.png",
+            "assets/pets/husky/switch-layers/switch-farewell/01.png",
+            "assets/pets/husky/switch-layers/switch-farewell/02.png",
+            "assets/pets/husky/switch-layers/switch-farewell/03.png",
+            "assets/pets/husky/switch-layers/switch-farewell/04.png",
+            "assets/pets/husky/switch-layers/switch-farewell/05.png",
+            "assets/pets/husky/switch-layers/switch-farewell/06.png",
+            "assets/pets/husky/switch-layers/switch-farewell/07.png"
+          ],
+          "frame_count": 8,
+          "cell_width": 192,
+          "cell_height": 208
+        }
+      },
+      "previews": {
+        "sleep": "previews/pets/husky/sleep-loop.gif",
+        "waiting": "previews/pets/husky/waiting-loop.gif",
+        "look": "previews/pets/husky/look-loop.gif"
+      },
+      "sources": {
+        "canonical": "sources/pets/husky/canonical-identity.png",
+        "prompt_set": "sources/pets/husky/prompt-set.json",
+        "strips": {
+          "canonical-identity": "sources/pets/husky/canonical-identity.png",
+          "idle": "sources/pets/husky/idle.png",
+          "switch-farewell": "sources/pets/husky/switch-farewell.png",
+          "switch-pickup": "sources/pets/husky/switch-pickup.png",
+          "switch-retrieve": "sources/pets/husky/switch-retrieve.png",
+          "waiting": "sources/pets/husky/waiting.png"
+        }
+      }
+    }
+  ],
+  "shared": {
+    "bed": "assets/shared/bed.png",
+    "toy": "assets/shared/toy.png",
+    "throw_hand_strip": "assets/shared/throw-hand-strip.png",
+    "sleeve_short": "assets/shared/sleeve-short.png",
+    "sleeve_attachment": "assets/shared/sleeve-attachment.json",
+    "throw_hand_frames": [
+      "assets/shared/throw-hand-frames/00.png",
+      "assets/shared/throw-hand-frames/01.png",
+      "assets/shared/throw-hand-frames/02.png",
+      "assets/shared/throw-hand-frames/03.png"
+    ]
+  },
+  "transitions": {
+    "duration_seconds": 7.2,
+    "fps": 20,
+    "width": 640,
+    "height": 400,
+    "frames_per_clip": 144,
+    "loop": false,
+    "native_state_slot": null,
+    "timeline": "assets/transitions/timeline.json",
+    "placement": "assets/transitions/placement.json",
+    "demo": "previews/switches/switch-demo.gif",
+    "storyboard": "previews/switches/switch-storyboard.png",
+    "clips": [
+      {
+        "from": "border-collie",
+        "to": "schnauzer",
+        "path": "previews/switches/border-collie--schnauzer.mp4",
+        "sha256": "b780edca3ba7402e1e3b84d08fc76da3a92913924bd1b6579280494557c10c29",
+        "bytes": 129564
+      },
+      {
+        "from": "border-collie",
+        "to": "golden-retriever",
+        "path": "previews/switches/border-collie--golden-retriever.mp4",
+        "sha256": "5186d4546cb840ffa191455860360b6ee8b6c94fe1ea73c14eac207f4b24bf80",
+        "bytes": 139354
+      },
+      {
+        "from": "border-collie",
+        "to": "husky",
+        "path": "previews/switches/border-collie--husky.mp4",
+        "sha256": "3d27fe61bb826a3d22bd87306675ed28fc89e24b6ee6f474d49f3643f9a4bbe7",
+        "bytes": 130725
+      },
+      {
+        "from": "schnauzer",
+        "to": "border-collie",
+        "path": "previews/switches/schnauzer--border-collie.mp4",
+        "sha256": "21de9763670ff0bbb5c0c743b8db82135a8964c56c9cfff370ccea0977c7bc4c",
+        "bytes": 122817
+      },
+      {
+        "from": "schnauzer",
+        "to": "golden-retriever",
+        "path": "previews/switches/schnauzer--golden-retriever.mp4",
+        "sha256": "e9f10e71691cd2772882e52c44ce0752e0c8822859004cd542dbbde6a17e81f6",
+        "bytes": 133987
+      },
+      {
+        "from": "schnauzer",
+        "to": "husky",
+        "path": "previews/switches/schnauzer--husky.mp4",
+        "sha256": "65fbea5cebf2fff5d9f2c2432697519bf18b248224b4a95f753b388616c23db9",
+        "bytes": 122193
+      },
+      {
+        "from": "golden-retriever",
+        "to": "border-collie",
+        "path": "previews/switches/golden-retriever--border-collie.mp4",
+        "sha256": "bbd1e5408d340cc4df8f9c3fff0ceced71bbaf82eaf8e9ad2264f2a448b901c7",
+        "bytes": 134787
+      },
+      {
+        "from": "golden-retriever",
+        "to": "schnauzer",
+        "path": "previews/switches/golden-retriever--schnauzer.mp4",
+        "sha256": "0edaec6060436da4445f818f75b3e8f5a2d01389e672ecb3e26d7c902a73e949",
+        "bytes": 131173
+      },
+      {
+        "from": "golden-retriever",
+        "to": "husky",
+        "path": "previews/switches/golden-retriever--husky.mp4",
+        "sha256": "16047ed48da1d89cb8a5b952e4123a6d92cc570961b88f09f3cec929636c8ff4",
+        "bytes": 131290
+      },
+      {
+        "from": "husky",
+        "to": "border-collie",
+        "path": "previews/switches/husky--border-collie.mp4",
+        "sha256": "16016ee53a46395f6a2fc15588f9d8344a0a22055202084ee7c3591f9f18e57b",
+        "bytes": 127370
+      },
+      {
+        "from": "husky",
+        "to": "schnauzer",
+        "path": "previews/switches/husky--schnauzer.mp4",
+        "sha256": "babe325036f3f409b74f06457dcaed85fdbb6eb9adba21019ed48f4c917f0851",
+        "bytes": 124196
+      },
+      {
+        "from": "husky",
+        "to": "golden-retriever",
+        "path": "previews/switches/husky--golden-retriever.mp4",
+        "sha256": "b9c3ca37f63c6b14c2388bf288694cd2bf8468639f135def56c5bd54a642feb0",
+        "bytes": 136057
+      }
+    ]
+  },
+  "gallery": {
+    "sleep": "previews/four-pets-sleep.gif",
+    "waiting": "previews/four-pets-waiting.gif"
+  },
+  "files": [
+    {
+      "path": "assets/pets/border-collie/layout.json",
+      "sha256": "0ac799baef85dadc642ff060b5b3ca21617cdf19d68764e144d2d9a6b619ce4a",
+      "bytes": 1582
+    },
+    {
+      "path": "assets/pets/border-collie/playback-timing.json",
+      "sha256": "4d443da4153730d6166880f0093d17aa1d6068ca0d6ab835136945e16e77699e",
+      "bytes": 510
+    },
+    {
+      "path": "assets/pets/border-collie/spritesheet.png",
+      "sha256": "ef2f3e1705d669c86e013e8caf00b36e9a14b98afa9e4da1eae3df3dcebf92c5",
+      "bytes": 2258841,
+      "width": 1536,
+      "height": 2288
+    },
+    {
+      "path": "assets/pets/border-collie/switch-layers/switch-farewell/00.png",
+      "sha256": "168fb30008de9758e44588ffb6b90994a43fc9d73c4675787a56bd1ec3cf7436",
+      "bytes": 30205,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/border-collie/switch-layers/switch-farewell/01.png",
+      "sha256": "f0276a7f6d5cc3b112319de5c2d3e3d379e5a93931a859b48db8adbd5953e7b0",
+      "bytes": 33728,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/border-collie/switch-layers/switch-farewell/02.png",
+      "sha256": "4d3117ad2a88d034eeba73459066de0d658aa185f2ee1edb5f10d6c1059d83b3",
+      "bytes": 32516,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/border-collie/switch-layers/switch-farewell/03.png",
+      "sha256": "5177eea8d0f5832ef35c1e0adcd27973e7fa22e1bad8280fb78facf33a9751f5",
+      "bytes": 29732,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/border-collie/switch-layers/switch-farewell/04.png",
+      "sha256": "71d3824cddf42efdb414db6e18dc5e0430813892f5706f6cdba0bc4e79d79b0e",
+      "bytes": 32268,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/border-collie/switch-layers/switch-farewell/05.png",
+      "sha256": "816743272176210a902e10581053c9b40321097e022946c55ea9e2fdaf96ac4f",
+      "bytes": 31448,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/border-collie/switch-layers/switch-farewell/06.png",
+      "sha256": "785ae8b9e1936755d7988199b8c023e54d2422a184a1267bdaa5757e76dbb171",
+      "bytes": 30674,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/border-collie/switch-layers/switch-farewell/07.png",
+      "sha256": "e9e9adb2ab6d2b459da8c44d5aebb465931c33a6e93dd719071ebc9d0c1fbc64",
+      "bytes": 30437,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/border-collie/switch-layers/switch-farewell.png",
+      "sha256": "d66a8f3c959f13e20332ad795e4b51b22bfef410426ca8902f8a2d433dcd1846",
+      "bytes": 247900,
+      "width": 1536,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/border-collie/switch-layers/switch-pickup/00.png",
+      "sha256": "b26ac4f64cfaf5673fee1eb1f69c28569f8d151214722119744dcec96198f027",
+      "bytes": 31047,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/border-collie/switch-layers/switch-pickup/01.png",
+      "sha256": "43d9c225ca56b7287bab3b31f818c09ff4aa7dc72cfcf4949399a079253b5e73",
+      "bytes": 28762,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/border-collie/switch-layers/switch-pickup/02.png",
+      "sha256": "bbcb747a5c415dd70e6447bdd7ee49571c79cdb6be821193af7974b426fd6369",
+      "bytes": 29731,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/border-collie/switch-layers/switch-pickup/03.png",
+      "sha256": "ba9a716bfbacf7b8bc9bbde3ce71e154ad36c44121e31fdae86d558bc64025d5",
+      "bytes": 32588,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/border-collie/switch-layers/switch-pickup/04.png",
+      "sha256": "e82fd6693b47730f43d5dab162080ed69d41dee5e5b0812d86ac498c4e0da33d",
+      "bytes": 35601,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/border-collie/switch-layers/switch-pickup/05.png",
+      "sha256": "7d91e66b3d4e5c658eee2ac2cf18aa7d258eb62efc6e83ae49e5ab075c00edc7",
+      "bytes": 32065,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/border-collie/switch-layers/switch-pickup.png",
+      "sha256": "9b7353130870da44d563f63767b8b81d4a2351b3b675da6696d8a363ca0fabe4",
+      "bytes": 188094,
+      "width": 1152,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/border-collie/switch-layers/switch-retrieve/00.png",
+      "sha256": "5a822b5e79b78f7b9eda6becf8e0b1257f38e3cd63f8dc38a7718ec7d2e0e545",
+      "bytes": 32082,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/border-collie/switch-layers/switch-retrieve/01.png",
+      "sha256": "8c3b473450c19e04a8dd5fc370d33ef33261aac7f134ec4c71c21136865fd36e",
+      "bytes": 30564,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/border-collie/switch-layers/switch-retrieve/02.png",
+      "sha256": "210b95ab21868536f59bc9f01e2ea45d7995b1657801c6d626c2b076902178fc",
+      "bytes": 27219,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/border-collie/switch-layers/switch-retrieve/03.png",
+      "sha256": "e798967a3f2a50432e8d03838bbc4eb6bca9a4d0f260f703a5aa62496075b2da",
+      "bytes": 31201,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/border-collie/switch-layers/switch-retrieve/04.png",
+      "sha256": "e5f6fb096a66cb9a85e7dd62fe1a20b567c9bc37ef6c451a2c0df926ce5de4e6",
+      "bytes": 33901,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/border-collie/switch-layers/switch-retrieve/05.png",
+      "sha256": "1024bdd543910cc5eac6ad118fc95998484bdd08512708034293dba3d22d68fd",
+      "bytes": 30807,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/border-collie/switch-layers/switch-retrieve/06.png",
+      "sha256": "93bb87d73d2a4e5e2a198f7f5da180f29644974f3c59bc6e746fe2bdd4739bf9",
+      "bytes": 30767,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/border-collie/switch-layers/switch-retrieve/07.png",
+      "sha256": "f65317cd2a130e24014ba3b2a5e5b7d62b32935072488dca0ec070c131fe5da5",
+      "bytes": 30933,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/border-collie/switch-layers/switch-retrieve.png",
+      "sha256": "0227b2a58a2a4aec091487b10e5870e165bfe1b4a92e28ecabda1d93242801bb",
+      "bytes": 245111,
+      "width": 1536,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/golden-retriever/layout.json",
+      "sha256": "0ac799baef85dadc642ff060b5b3ca21617cdf19d68764e144d2d9a6b619ce4a",
+      "bytes": 1582
+    },
+    {
+      "path": "assets/pets/golden-retriever/playback-timing.json",
+      "sha256": "4d443da4153730d6166880f0093d17aa1d6068ca0d6ab835136945e16e77699e",
+      "bytes": 510
+    },
+    {
+      "path": "assets/pets/golden-retriever/spritesheet.png",
+      "sha256": "27577e20da07e2f7885e3be506e48a06482b977c77c0e878158e668941774aea",
+      "bytes": 2383964,
+      "width": 1536,
+      "height": 2288
+    },
+    {
+      "path": "assets/pets/golden-retriever/switch-layers/switch-farewell/00.png",
+      "sha256": "e0a29136dff25223de160ff387aae42343af49eb4f7f3628c1e989d76106020e",
+      "bytes": 33558,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/golden-retriever/switch-layers/switch-farewell/01.png",
+      "sha256": "ad2d36db0e5b52a19ac9e1aa726b9facd8764bf12b17a442c22b7ee75463057f",
+      "bytes": 37485,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/golden-retriever/switch-layers/switch-farewell/02.png",
+      "sha256": "aedab6735bd06528714ab71cd62aed1247d913005d3dfc5fc885bf9a15b9b49c",
+      "bytes": 36425,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/golden-retriever/switch-layers/switch-farewell/03.png",
+      "sha256": "2f9021bc6121194574836206f3e865e04f83f38a163ebaa77888824c1e24a1e4",
+      "bytes": 33563,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/golden-retriever/switch-layers/switch-farewell/04.png",
+      "sha256": "2e324160efbba08296eef39d3ab1e5d1daf04eec051c9f7d506fffd74bc8dab7",
+      "bytes": 34360,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/golden-retriever/switch-layers/switch-farewell/05.png",
+      "sha256": "c5cd4d94c5610caeed5f3dbbb5d4a456e34c2e65b48f0665a19b6dc9dc06ce81",
+      "bytes": 33739,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/golden-retriever/switch-layers/switch-farewell/06.png",
+      "sha256": "1b01e9773301defdb548af6a721bdc63ed42376cdff268b6553223fc7cfb0bce",
+      "bytes": 32303,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/golden-retriever/switch-layers/switch-farewell/07.png",
+      "sha256": "eb3a0c27992731b022ed7873a1155705027bf983b414d07937a3d861fecee27c",
+      "bytes": 33061,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/golden-retriever/switch-layers/switch-farewell.png",
+      "sha256": "dfd12b0da4bf8405e72afb32fc2a239cd5bbbb407605e9874f865cb1fd811290",
+      "bytes": 271553,
+      "width": 1536,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/golden-retriever/switch-layers/switch-pickup/00.png",
+      "sha256": "ede083b5f1973fdb908c619091688761d31c40ef5f64368867cbb8f05dc3f8d5",
+      "bytes": 38445,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/golden-retriever/switch-layers/switch-pickup/01.png",
+      "sha256": "d8c2807230a89e496af0cc6ae0b4457d5ac988fab34c62f92e7b0be82918aa06",
+      "bytes": 35701,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/golden-retriever/switch-layers/switch-pickup/02.png",
+      "sha256": "3ee38dd46d1978df2533828c8ab832ccc03f48029a7bcc05e64f3ac536d9accb",
+      "bytes": 35414,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/golden-retriever/switch-layers/switch-pickup/03.png",
+      "sha256": "7664c81cac9c316960438b05c699f2a09eb6562db27c75b80f21e24f0e2f1e81",
+      "bytes": 38879,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/golden-retriever/switch-layers/switch-pickup/04.png",
+      "sha256": "992138f50c9e816371eb88ef5fc892f144133e14c702c4257c31607e5d5095da",
+      "bytes": 38847,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/golden-retriever/switch-layers/switch-pickup/05.png",
+      "sha256": "779d2323bb69321534c1e766a42b90051ca1d79e6e4ed3d925cb68a489aea4e6",
+      "bytes": 35687,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/golden-retriever/switch-layers/switch-pickup.png",
+      "sha256": "f42271de8f8324b385592ac1a45e1f171708558ebc364cbb730ffdafbf41ea72",
+      "bytes": 221320,
+      "width": 1152,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/golden-retriever/switch-layers/switch-retrieve/00.png",
+      "sha256": "8a622e6af74b120c064ef3170bbba205d212c833823f0448880f2ef26ca2dd80",
+      "bytes": 34869,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/golden-retriever/switch-layers/switch-retrieve/01.png",
+      "sha256": "7fd4a83712fe489e1e65c919c4f3e555a6514bb51c1e8e3518a67e7ff794fbea",
+      "bytes": 32917,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/golden-retriever/switch-layers/switch-retrieve/02.png",
+      "sha256": "a422883ca64a42c151acd14b9155c0aa93e1d46b6d0a624b6d8994568b90e5e8",
+      "bytes": 33874,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/golden-retriever/switch-layers/switch-retrieve/03.png",
+      "sha256": "6156f0b51028c0af27a122352e8b70b956ae58afadcaef05aadea5a6ff368d39",
+      "bytes": 31757,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/golden-retriever/switch-layers/switch-retrieve/04.png",
+      "sha256": "ef1865f464c7c459587017cf5a43deb62cc4ee307f8797b5edb2caafdbb8391a",
+      "bytes": 37144,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/golden-retriever/switch-layers/switch-retrieve/05.png",
+      "sha256": "9c387ebe672c2e3c8cc3918231082855add3ba117ec5cfe4271e5c7445cf6abf",
+      "bytes": 35404,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/golden-retriever/switch-layers/switch-retrieve/06.png",
+      "sha256": "b1c6fbd29b16640c6ffbdb680f1739d30394e8bc3cdb47b51912a060e982c7b1",
+      "bytes": 35032,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/golden-retriever/switch-layers/switch-retrieve/07.png",
+      "sha256": "9244cb588850f3774ac562e269a4507767e33020671e03628564271c20894064",
+      "bytes": 35357,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/golden-retriever/switch-layers/switch-retrieve.png",
+      "sha256": "5445219bad371b9a783a6de8d15558f8280db0ebec291ff8cc36ec49d96c3516",
+      "bytes": 273429,
+      "width": 1536,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/husky/layout.json",
+      "sha256": "0ac799baef85dadc642ff060b5b3ca21617cdf19d68764e144d2d9a6b619ce4a",
+      "bytes": 1582
+    },
+    {
+      "path": "assets/pets/husky/playback-timing.json",
+      "sha256": "4d443da4153730d6166880f0093d17aa1d6068ca0d6ab835136945e16e77699e",
+      "bytes": 510
+    },
+    {
+      "path": "assets/pets/husky/spritesheet.png",
+      "sha256": "eecbe5417892a108652be6967179eaf020ebb9836aa813ae2b741bb52d52ca71",
+      "bytes": 2271958,
+      "width": 1536,
+      "height": 2288
+    },
+    {
+      "path": "assets/pets/husky/switch-layers/switch-farewell/00.png",
+      "sha256": "c11e357163cc176a2beaf3f3a86124daa41940644c50b819124c6e980ca84b70",
+      "bytes": 31279,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/husky/switch-layers/switch-farewell/01.png",
+      "sha256": "0ef318b1be05973b4e1c992d303353a6ca6e22496daf483c05b2df2a1f777a27",
+      "bytes": 33430,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/husky/switch-layers/switch-farewell/02.png",
+      "sha256": "9f3887ab4eb0a8e1d8b851602f0c5461840f2595f6dceea92ed5dd14c9666554",
+      "bytes": 32883,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/husky/switch-layers/switch-farewell/03.png",
+      "sha256": "d973a6657a7c96d2321a98f15966f9225ae7a8a8f2093e87c873e9554f94af5a",
+      "bytes": 31125,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/husky/switch-layers/switch-farewell/04.png",
+      "sha256": "a8812d3158922aa1e7bb5498d711a2a4f528c5381523e00ab3b35d124fcf883f",
+      "bytes": 31114,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/husky/switch-layers/switch-farewell/05.png",
+      "sha256": "a9a5188a883e84c8358e3ade8ab1cf913e321c52a8666dc4c5cb9e95ab3e51d9",
+      "bytes": 30639,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/husky/switch-layers/switch-farewell/06.png",
+      "sha256": "ee2336fda46862b93dfad86e6aa0c05fa5d70c09a0b33b7c58cd95461b006811",
+      "bytes": 30792,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/husky/switch-layers/switch-farewell/07.png",
+      "sha256": "276ce51acee6568eab103bd5105ce766178d6d13cd067c645d1260ff610fa4b7",
+      "bytes": 29873,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/husky/switch-layers/switch-farewell.png",
+      "sha256": "d916724f3c3cc7bd0124510ee7a5bfc23c45b3abee602cb9c150592c386a3904",
+      "bytes": 248550,
+      "width": 1536,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/husky/switch-layers/switch-pickup/00.png",
+      "sha256": "72fbc9dd7c68dae129c3d5121c1efed696b6099fa2d620feccb43890ce7c09f2",
+      "bytes": 32893,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/husky/switch-layers/switch-pickup/01.png",
+      "sha256": "0a8c3ff41b84a7d366c29505d94925b715532e92cb0006e110dd41f07675e748",
+      "bytes": 30418,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/husky/switch-layers/switch-pickup/02.png",
+      "sha256": "27210aa50658ecf8ff0165e65f4e370add3d304f871e9823624b648989963a4f",
+      "bytes": 31456,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/husky/switch-layers/switch-pickup/03.png",
+      "sha256": "926231f23a71e4e262bad3356bba04c5efe8a599ce46c7b451a1937d680d58e0",
+      "bytes": 34145,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/husky/switch-layers/switch-pickup/04.png",
+      "sha256": "7db8b8d1901bc37747a0333f73dcb41a773bdffa7cdd922b71ebebe0b578823c",
+      "bytes": 33392,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/husky/switch-layers/switch-pickup/05.png",
+      "sha256": "c64d0be57a51f4f7f6a15b33e225a1d4f55420e024dd57f6907129abf50a4383",
+      "bytes": 31094,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/husky/switch-layers/switch-pickup.png",
+      "sha256": "c9cad421404bf434bfebeb28da918f48e8e4703dd1d12198d712cff060cf410c",
+      "bytes": 191006,
+      "width": 1152,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/husky/switch-layers/switch-retrieve/00.png",
+      "sha256": "7b391f5656d536f0a3bf10ec3580aa8024345562bef48b5751cedc6ec597c40e",
+      "bytes": 34194,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/husky/switch-layers/switch-retrieve/01.png",
+      "sha256": "2ba3306ee75664e8601c4534c015c5723f267eecba4c4de5eafd64a0c2066eb3",
+      "bytes": 31620,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/husky/switch-layers/switch-retrieve/02.png",
+      "sha256": "42a9c6a3c316c841f31450aa80b2aae7469c96c077b0ccda998674f95f94a215",
+      "bytes": 29296,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/husky/switch-layers/switch-retrieve/03.png",
+      "sha256": "66ebb8b1a7a37e3a3d9a8323d38c9cdb286679bfd82e8bb1cc161d0ef42714cb",
+      "bytes": 33147,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/husky/switch-layers/switch-retrieve/04.png",
+      "sha256": "771db7844c40f20767f65a276337d4276f0496744d6983444f916d3848e6ab21",
+      "bytes": 33403,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/husky/switch-layers/switch-retrieve/05.png",
+      "sha256": "e4a2d6ec3a4017130e711019e5281d43797accbb3ef71adc38842c8b7752347b",
+      "bytes": 31747,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/husky/switch-layers/switch-retrieve/06.png",
+      "sha256": "0e1d4c4f2afb189e1f196ac219d5bddfbab25308e2337cf253456979d67eed62",
+      "bytes": 31401,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/husky/switch-layers/switch-retrieve/07.png",
+      "sha256": "5e371c92004b85a2736f5143de925df36216dcc4bca2f4ea5ae50e82120408ef",
+      "bytes": 31651,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/husky/switch-layers/switch-retrieve.png",
+      "sha256": "4d96a1ac83bf904ded895e524ae68c055a309c85d3fc422f4a0dfb08684e7a3d",
+      "bytes": 253590,
+      "width": 1536,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/schnauzer/layout.json",
+      "sha256": "0ac799baef85dadc642ff060b5b3ca21617cdf19d68764e144d2d9a6b619ce4a",
+      "bytes": 1582
+    },
+    {
+      "path": "assets/pets/schnauzer/playback-timing.json",
+      "sha256": "4d443da4153730d6166880f0093d17aa1d6068ca0d6ab835136945e16e77699e",
+      "bytes": 510
+    },
+    {
+      "path": "assets/pets/schnauzer/spritesheet.png",
+      "sha256": "56f64ece0c355002780ca395df381f36441fedb22e44988403be9916b6e94d23",
+      "bytes": 2266603,
+      "width": 1536,
+      "height": 2288
+    },
+    {
+      "path": "assets/pets/schnauzer/switch-layers/switch-farewell/00.png",
+      "sha256": "e8d72f0ff452a7c44cfbc7d273e48fd20afea73afd614bb9d7cc8ca67234e9c7",
+      "bytes": 29630,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/schnauzer/switch-layers/switch-farewell/01.png",
+      "sha256": "e1f5e37e4aea6cf57b5425fa855aa3872e8b3cfc03442dc0f26c59a6486741d8",
+      "bytes": 33613,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/schnauzer/switch-layers/switch-farewell/02.png",
+      "sha256": "2ff8e4e76ec216de2b573aa84318c2e4eb1c952a7bc45fc2f57f45e7d5ec1d34",
+      "bytes": 32308,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/schnauzer/switch-layers/switch-farewell/03.png",
+      "sha256": "78aa5949a90e72277cd52f0af843f6e576ad49eafb789b14f56b51c50547d41c",
+      "bytes": 29648,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/schnauzer/switch-layers/switch-farewell/04.png",
+      "sha256": "bffa8c43ed45235b6e96db63b3792d03aade325950cb0b9518d5088be248387c",
+      "bytes": 28999,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/schnauzer/switch-layers/switch-farewell/05.png",
+      "sha256": "1c1f92d9c37778f8b63905cba7be9461e303c1e58583c7832071ad67eb66fce8",
+      "bytes": 28206,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/schnauzer/switch-layers/switch-farewell/06.png",
+      "sha256": "ef6223e10d79c7a82cb2f4f750b88882e7f01c9dacaebfe312d25c629ac49aca",
+      "bytes": 29058,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/schnauzer/switch-layers/switch-farewell/07.png",
+      "sha256": "fb1783520c24ebbbbc28befa8cc8602dcfe17e2be2c513c8a436d8c2cdd1937c",
+      "bytes": 29066,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/schnauzer/switch-layers/switch-farewell.png",
+      "sha256": "4d5f1171192f56e2b4db09ae55e1cd4caf06c84907db8f952f430a7f524af1eb",
+      "bytes": 237342,
+      "width": 1536,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/schnauzer/switch-layers/switch-pickup/00.png",
+      "sha256": "76699ebbc34d79d64ce086bf23ee872c47b128670a849da8e6f62301b8a914b9",
+      "bytes": 27839,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/schnauzer/switch-layers/switch-pickup/01.png",
+      "sha256": "c8ac22ed271a1f35c0cc888f238f45103617a78a05e04926d916606c02ef4d2e",
+      "bytes": 25104,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/schnauzer/switch-layers/switch-pickup/02.png",
+      "sha256": "7c3078630476bce3bc379bfcde409072db53978ab7c19008e42ecb0a82f05efd",
+      "bytes": 26003,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/schnauzer/switch-layers/switch-pickup/03.png",
+      "sha256": "462bd7f0765fd829a4cd778b89cc13dd3b2497b55beec40fe2ef76ae0d73cd9b",
+      "bytes": 30004,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/schnauzer/switch-layers/switch-pickup/04.png",
+      "sha256": "2d5c9b532c0c8e1e30e280a278484a4e989f45e3b6c3d7f4192723da33f25117",
+      "bytes": 31052,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/schnauzer/switch-layers/switch-pickup/05.png",
+      "sha256": "7ac0b70ab291e64a1534c034fe3ad3cca3b214a1fc4466e7915928b5e4d4626a",
+      "bytes": 30206,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/schnauzer/switch-layers/switch-pickup.png",
+      "sha256": "697b056908b8d511b1faf588ca3daa7d9a034aba87ed6a8aaba332636160823b",
+      "bytes": 167695,
+      "width": 1152,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/schnauzer/switch-layers/switch-retrieve/00.png",
+      "sha256": "1066b424f06b1e9e233fcd1c7c91bddade782158de3d7d5a4ddd761067a9ed1b",
+      "bytes": 28114,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/schnauzer/switch-layers/switch-retrieve/01.png",
+      "sha256": "9106f0725830afb7edac011431d3b66c7cf0682ffbbb9812a559e66e3278db29",
+      "bytes": 27218,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/schnauzer/switch-layers/switch-retrieve/02.png",
+      "sha256": "f467df2c1a56da99bce12740a42bb8a78e227b2611d3de20a28496e3e720801d",
+      "bytes": 23654,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/schnauzer/switch-layers/switch-retrieve/03.png",
+      "sha256": "29970628a62b1a3bab2c71041be36b1677e65ec6d6f2c90140ab7abf1385dbf4",
+      "bytes": 27956,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/schnauzer/switch-layers/switch-retrieve/04.png",
+      "sha256": "352c75b14290730591708ec7bf3f50e45389186e1d63cbf4350b7afd3cb1b65f",
+      "bytes": 29918,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/schnauzer/switch-layers/switch-retrieve/05.png",
+      "sha256": "00503297e6adfbd03b9eaf5b669efb0b1697adfda01f26d42783098640e54287",
+      "bytes": 30566,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/schnauzer/switch-layers/switch-retrieve/06.png",
+      "sha256": "d69098999288d078c93a17e0f994aa8d7e68dc541736d09b83966fbc487f8958",
+      "bytes": 30454,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/schnauzer/switch-layers/switch-retrieve/07.png",
+      "sha256": "b2098d32e48673eede622af565f4a5e98a6d6da242f4edf4de71f1d540091a47",
+      "bytes": 30975,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/pets/schnauzer/switch-layers/switch-retrieve.png",
+      "sha256": "5b70a61acc42178f1fbeafeff234c67f3c53690910df18b2623da7b5dff95821",
+      "bytes": 227013,
+      "width": 1536,
+      "height": 208
+    },
+    {
+      "path": "assets/shared/bed.png",
+      "sha256": "c24bb652c3cdf66e4c04acc32faf8b615dfe5ba4894c4a30eb5bc149cce3b652",
+      "bytes": 805886,
+      "width": 1383,
+      "height": 713
+    },
+    {
+      "path": "assets/shared/sleeve-attachment.json",
+      "sha256": "5eb316cafa5612d1ec985e333a714dd55c2032a4efed4b5b0c3f409f92c27bce",
+      "bytes": 561
+    },
+    {
+      "path": "assets/shared/sleeve-short.png",
+      "sha256": "6851a569275966169273f07e63f1815ad0705625133be1fa27487be48d2530b4",
+      "bytes": 104695,
+      "width": 600,
+      "height": 420
+    },
+    {
+      "path": "assets/shared/throw-hand-frames/00.png",
+      "sha256": "d753eaa39024f3953818644c3964cf786575d65259264e692ab285e92737f9b0",
+      "bytes": 31919,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/shared/throw-hand-frames/01.png",
+      "sha256": "4862ebf51b38708c028c1c04a6aa14ac101ea2312af8b0df6ca3a91393a75218",
+      "bytes": 36745,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/shared/throw-hand-frames/02.png",
+      "sha256": "b91cb482653858b7b93f70775e3bce53014f3a99beb2de5c7dbabfc4d39fec43",
+      "bytes": 31459,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/shared/throw-hand-frames/03.png",
+      "sha256": "6ed983ded7b31ceb6c98ee58c13cf1c61133c69a672561f263a181c4efb103fb",
+      "bytes": 29639,
+      "width": 192,
+      "height": 208
+    },
+    {
+      "path": "assets/shared/throw-hand-strip.png",
+      "sha256": "e09e95e13e7c55cae23ed30670eb9be72ba77d137d3cc9d50422bc260026969a",
+      "bytes": 129524,
+      "width": 768,
+      "height": 208
+    },
+    {
+      "path": "assets/shared/toy.png",
+      "sha256": "dd26f816a7fd228ad77072f2e222b38152c163e586401021990701f79407ff8b",
+      "bytes": 538470,
+      "width": 1253,
+      "height": 713
+    },
+    {
+      "path": "assets/transitions/placement.json",
+      "sha256": "5476e0fa6207ddd68b1ebe820826a56bb89b8f697c006cc85ddef2b783400e77",
+      "bytes": 1292
+    },
+    {
+      "path": "assets/transitions/timeline.json",
+      "sha256": "91a975d09aafc26498476441d0a3d190056661b3b1027466e90d1928508536c5",
+      "bytes": 1899
+    },
+    {
+      "path": "sources/pets/border-collie/canonical-identity.png",
+      "sha256": "dbba143dd5a54ac6bc53227ec2abd620dfb0e2074088b914f573414db8d54979",
+      "bytes": 1462846,
+      "width": 1206,
+      "height": 1305
+    },
+    {
+      "path": "sources/pets/border-collie/idle.png",
+      "sha256": "44950e25ab83a9e27d9b6eec3f53bc237c2cd7202fce0b82186f09750844fbcc",
+      "bytes": 1538904,
+      "width": 2172,
+      "height": 724
+    },
+    {
+      "path": "sources/pets/border-collie/prompt-set.json",
+      "sha256": "8e97818f62b75d994bd8ef40f5b8b7fdcae856d5292e9e066e383e7bda8d2f44",
+      "bytes": 45598
+    },
+    {
+      "path": "sources/pets/border-collie/switch-farewell.png",
+      "sha256": "588d2d5e393078f7cb2f5a95748e174472ef7fffddb26bab8bf7fe7c34e563d4",
+      "bytes": 1594303,
+      "width": 2172,
+      "height": 724
+    },
+    {
+      "path": "sources/pets/border-collie/switch-pickup-prompt.txt",
+      "sha256": "04092b280d5280d9daa6133e95e460506d48a7e06a281606791d01f0c6a8c6d7",
+      "bytes": 1801
+    },
+    {
+      "path": "sources/pets/border-collie/switch-pickup.png",
+      "sha256": "8b14020cef8cf30736153eb2dde6c1942a73ad9d1e3be490802bb50b3bb0c02b",
+      "bytes": 1455777,
+      "width": 2172,
+      "height": 724
+    },
+    {
+      "path": "sources/pets/border-collie/switch-retrieve.png",
+      "sha256": "abcd586a6e9c9f9c6fb7b3240368a87fd4c03671e20dedd01d2c60e867557521",
+      "bytes": 1595774,
+      "width": 2172,
+      "height": 724
+    },
+    {
+      "path": "sources/pets/border-collie/waiting.png",
+      "sha256": "0a180e83a223c9c96bbd6a221379d05809490be4d58ab57fea9e5590433631b2",
+      "bytes": 1669927,
+      "width": 2172,
+      "height": 724
+    },
+    {
+      "path": "sources/pets/golden-retriever/canonical-identity.png",
+      "sha256": "56280984611b792a00b7033d5a7d69dbabe05660c621903912cf3fb035e341b5",
+      "bytes": 1511625,
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "path": "sources/pets/golden-retriever/idle.png",
+      "sha256": "e1e838763fe624fa1c86bd3bfca92cfd96caf55da200a2f4853fb0eace8d6f5b",
+      "bytes": 1547127,
+      "width": 2172,
+      "height": 724
+    },
+    {
+      "path": "sources/pets/golden-retriever/prompt-set.json",
+      "sha256": "245c77649d96eb75ea45035a0c01b111c5414fd780388b480aa2a20c16187778",
+      "bytes": 43281
+    },
+    {
+      "path": "sources/pets/golden-retriever/switch-farewell.png",
+      "sha256": "336cfbe206d3cba999738db0f4762c49e2c3ca39d31b93edd3ae97f9b149bd13",
+      "bytes": 1576814,
+      "width": 2172,
+      "height": 724
+    },
+    {
+      "path": "sources/pets/golden-retriever/switch-pickup-prompt.txt",
+      "sha256": "5d068709f01249e68ae23f057c8d6ac09d6525863a53000886d13a1ab0617def",
+      "bytes": 2020
+    },
+    {
+      "path": "sources/pets/golden-retriever/switch-pickup.png",
+      "sha256": "ad15541b294e8c4feacd18b472c03e85cfc79629baac5af31ade09354688793b",
+      "bytes": 1499398,
+      "width": 2172,
+      "height": 724
+    },
+    {
+      "path": "sources/pets/golden-retriever/switch-retrieve.png",
+      "sha256": "3985816a6b72b137e674e78588c2935301e42d22641dd037d7010eca66df79bf",
+      "bytes": 1561816,
+      "width": 2172,
+      "height": 724
+    },
+    {
+      "path": "sources/pets/golden-retriever/waiting.png",
+      "sha256": "4aa21b706c289d95c4d7d5845ac30a640703de17a44006cc4fb8f0a1ccc4a714",
+      "bytes": 1671444,
+      "width": 2172,
+      "height": 724
+    },
+    {
+      "path": "sources/pets/husky/canonical-identity.png",
+      "sha256": "a750cb06f25b537822f0f55d60dbf26075714732c04772b42f295e564729f542",
+      "bytes": 1500478,
+      "width": 1205,
+      "height": 1305
+    },
+    {
+      "path": "sources/pets/husky/idle.png",
+      "sha256": "6b805ac11b93710c996e3d1bf1bf518c330ebb0dc647a5c710854b39bc904b1a",
+      "bytes": 1531953,
+      "width": 2172,
+      "height": 724
+    },
+    {
+      "path": "sources/pets/husky/prompt-set.json",
+      "sha256": "b72fc8b735b230239167655654f3f8a7cd5c9b5fd10629401d032247e904352e",
+      "bytes": 46828
+    },
+    {
+      "path": "sources/pets/husky/switch-farewell.png",
+      "sha256": "9c3f9cf657b174e2c0c858e03351c91c32cc2a4d3270e64b7c877a653b20bcc9",
+      "bytes": 1659099,
+      "width": 2172,
+      "height": 724
+    },
+    {
+      "path": "sources/pets/husky/switch-pickup-prompt.txt",
+      "sha256": "33a00245be948ea3b6c83e56588519f9d45adac3158a3bd03b6be60bb658b9d0",
+      "bytes": 1901
+    },
+    {
+      "path": "sources/pets/husky/switch-pickup.png",
+      "sha256": "4fd350b70b8489528f0742b5ffc91b1435d564d0f69b953442f03f06bb2f1cc1",
+      "bytes": 1489997,
+      "width": 2172,
+      "height": 724
+    },
+    {
+      "path": "sources/pets/husky/switch-retrieve.png",
+      "sha256": "ff92449141a98971711d44af24d016d13abf843f24688bf2108ac80428d225a9",
+      "bytes": 1612497,
+      "width": 2172,
+      "height": 724
+    },
+    {
+      "path": "sources/pets/husky/waiting.png",
+      "sha256": "f5844feb1e40a3fdaeae27d127d2ab27073f4fca92bf423627a5ae654898b9e6",
+      "bytes": 1685344,
+      "width": 2172,
+      "height": 724
+    },
+    {
+      "path": "sources/pets/schnauzer/canonical-identity.png",
+      "sha256": "830b9fdd7b017b0b7210026f295e96284d3988f4246029a7c3d842f246db8035",
+      "bytes": 1568982,
+      "width": 1206,
+      "height": 1305
+    },
+    {
+      "path": "sources/pets/schnauzer/idle.png",
+      "sha256": "d3e5fe31f2c68aeb9c1836ec4d4930d4d507a442d2daf60614521a01c594724c",
+      "bytes": 1564884,
+      "width": 2172,
+      "height": 724
+    },
+    {
+      "path": "sources/pets/schnauzer/prompt-set.json",
+      "sha256": "a870eacd7980fbcbd327492a17412f7523f0512ac10fb5436e50d2698045a873",
+      "bytes": 44380
+    },
+    {
+      "path": "sources/pets/schnauzer/switch-farewell.png",
+      "sha256": "182b547262363dd33711e51c80f27053f4f5c6b7191241065ad2d752025f06a8",
+      "bytes": 1714538,
+      "width": 2172,
+      "height": 724
+    },
+    {
+      "path": "sources/pets/schnauzer/switch-pickup-prompt.txt",
+      "sha256": "4ff24b8537de4125185868fc95bad473294130dcbfa595bb50d6b818867305d7",
+      "bytes": 2005
+    },
+    {
+      "path": "sources/pets/schnauzer/switch-pickup.png",
+      "sha256": "cbe3355b1c089a2e21fe624bac11cdf7323978f6742227279cb05f31b53764b7",
+      "bytes": 1495953,
+      "width": 2172,
+      "height": 724
+    },
+    {
+      "path": "sources/pets/schnauzer/switch-retrieve.png",
+      "sha256": "4b088f59c1bdd5a70ccbff471c56d0a2fc96509d322d976977876029371ade0f",
+      "bytes": 1649093,
+      "width": 2172,
+      "height": 724
+    },
+    {
+      "path": "sources/pets/schnauzer/waiting.png",
+      "sha256": "80d686aad207fddbeecdc233ae334057f20d85aee8779c213d471f69e591e71c",
+      "bytes": 1726078,
+      "width": 2172,
+      "height": 724
+    },
+    {
+      "path": "sources/shared/bed-source.png",
+      "sha256": "f761d0b207dd5f91299c8e35ba76fe988a2bbf75658562cf1d60d487edb0af72",
+      "bytes": 1380961,
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "path": "sources/shared/prompt-set.json",
+      "sha256": "f27f52d8724fba4b1495096e1573db2d113f643a2f5c54e7a47090758c5816fc",
+      "bytes": 3948
+    },
+    {
+      "path": "sources/shared/throw-hand-source.png",
+      "sha256": "272c31f0256f1cd71c4cdbe7eb743716045c93d7e7a8b576692e3bf1d8e23eec",
+      "bytes": 1435943,
+      "width": 2172,
+      "height": 724
+    },
+    {
+      "path": "sources/shared/toy-source.png",
+      "sha256": "3c508c0468e7d04b29f2a599e4eb382a62844ed4595ca6277e789ae4d739b7ff",
+      "bytes": 1321427,
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "path": "previews/four-pets-sleep.gif",
+      "sha256": "8d5ec02cca5b13c6ffb0ac75f225dff17ff42f4e135c7efb8f1f7245a5f794de",
+      "bytes": 292312
+    },
+    {
+      "path": "previews/four-pets-waiting.gif",
+      "sha256": "a8ac7b25baed389bf2c20eb8cf551e3b9323aa374ddb8a9a0957bc82c8c1ce98",
+      "bytes": 247648
+    },
+    {
+      "path": "previews/pets/border-collie/look-loop.gif",
+      "sha256": "03383165f37e30b1b3c50c5a34af9f43db6c85ff38431e44f22ae540ca66adb5",
+      "bytes": 111448
+    },
+    {
+      "path": "previews/pets/border-collie/sleep-loop.gif",
+      "sha256": "b9261a5be6f98710e317f1648429b379d5c191e06c0494404c2a27b578e01fb9",
+      "bytes": 51985
+    },
+    {
+      "path": "previews/pets/border-collie/waiting-loop.gif",
+      "sha256": "e7aa33637404154a4434be8799f85140808675f811dcf143c63da319ea6ef703",
+      "bytes": 42437
+    },
+    {
+      "path": "previews/pets/golden-retriever/look-loop.gif",
+      "sha256": "ab6801ce18ce88954c09f2c7b2caf8cfc6d7a46133a14e4fc1fe90cb89e4dc75",
+      "bytes": 116328
+    },
+    {
+      "path": "previews/pets/golden-retriever/sleep-loop.gif",
+      "sha256": "2692c213d7d24cbb62d51581d39ff6f051e4aa859ae9cc8ac781b14a806538c6",
+      "bytes": 53891
+    },
+    {
+      "path": "previews/pets/golden-retriever/waiting-loop.gif",
+      "sha256": "a95f48718a55f0dec30c12f902c8c445645a68372e35688367e0afc1c67c2584",
+      "bytes": 47501
+    },
+    {
+      "path": "previews/pets/husky/look-loop.gif",
+      "sha256": "7ae5b45967937cdf996e45a9b9f100cf6ae1db178cf53a87420eab9f130338d3",
+      "bytes": 112493
+    },
+    {
+      "path": "previews/pets/husky/sleep-loop.gif",
+      "sha256": "17a006dd802adfe1b360c6a29a96f6775495ec720e697363706b2dd9f41f6e13",
+      "bytes": 50033
+    },
+    {
+      "path": "previews/pets/husky/waiting-loop.gif",
+      "sha256": "f6b05d3345a9c46764225ddab145cb85d90e4c2196b18b0c4511f5522198e786",
+      "bytes": 40983
+    },
+    {
+      "path": "previews/pets/schnauzer/look-loop.gif",
+      "sha256": "7c22607ab0981e4772b65e5b233ba23beb58e465c723cadd9af91c761434b676",
+      "bytes": 120702
+    },
+    {
+      "path": "previews/pets/schnauzer/sleep-loop.gif",
+      "sha256": "cec0ee6a24852c194f7d153a2e224c536643b2488478594a20923a2e000cc42c",
+      "bytes": 53563
+    },
+    {
+      "path": "previews/pets/schnauzer/waiting-loop.gif",
+      "sha256": "d071abe9a532e4863f85a73b7329b852742ecadf5900fd6dfc16008973bf4773",
+      "bytes": 42817
+    },
+    {
+      "path": "previews/switches/border-collie--golden-retriever.mp4",
+      "sha256": "5186d4546cb840ffa191455860360b6ee8b6c94fe1ea73c14eac207f4b24bf80",
+      "bytes": 139354
+    },
+    {
+      "path": "previews/switches/border-collie--husky.mp4",
+      "sha256": "3d27fe61bb826a3d22bd87306675ed28fc89e24b6ee6f474d49f3643f9a4bbe7",
+      "bytes": 130725
+    },
+    {
+      "path": "previews/switches/border-collie--schnauzer.mp4",
+      "sha256": "b780edca3ba7402e1e3b84d08fc76da3a92913924bd1b6579280494557c10c29",
+      "bytes": 129564
+    },
+    {
+      "path": "previews/switches/golden-retriever--border-collie.mp4",
+      "sha256": "bbd1e5408d340cc4df8f9c3fff0ceced71bbaf82eaf8e9ad2264f2a448b901c7",
+      "bytes": 134787
+    },
+    {
+      "path": "previews/switches/golden-retriever--husky.mp4",
+      "sha256": "16047ed48da1d89cb8a5b952e4123a6d92cc570961b88f09f3cec929636c8ff4",
+      "bytes": 131290
+    },
+    {
+      "path": "previews/switches/golden-retriever--schnauzer.mp4",
+      "sha256": "0edaec6060436da4445f818f75b3e8f5a2d01389e672ecb3e26d7c902a73e949",
+      "bytes": 131173
+    },
+    {
+      "path": "previews/switches/husky--border-collie.mp4",
+      "sha256": "16016ee53a46395f6a2fc15588f9d8344a0a22055202084ee7c3591f9f18e57b",
+      "bytes": 127370
+    },
+    {
+      "path": "previews/switches/husky--golden-retriever.mp4",
+      "sha256": "b9c3ca37f63c6b14c2388bf288694cd2bf8468639f135def56c5bd54a642feb0",
+      "bytes": 136057
+    },
+    {
+      "path": "previews/switches/husky--schnauzer.mp4",
+      "sha256": "babe325036f3f409b74f06457dcaed85fdbb6eb9adba21019ed48f4c917f0851",
+      "bytes": 124196
+    },
+    {
+      "path": "previews/switches/schnauzer--border-collie.mp4",
+      "sha256": "21de9763670ff0bbb5c0c743b8db82135a8964c56c9cfff370ccea0977c7bc4c",
+      "bytes": 122817
+    },
+    {
+      "path": "previews/switches/schnauzer--golden-retriever.mp4",
+      "sha256": "e9f10e71691cd2772882e52c44ce0752e0c8822859004cd542dbbde6a17e81f6",
+      "bytes": 133987
+    },
+    {
+      "path": "previews/switches/schnauzer--husky.mp4",
+      "sha256": "65fbea5cebf2fff5d9f2c2432697519bf18b248224b4a95f753b388616c23db9",
+      "bytes": 122193
+    },
+    {
+      "path": "previews/switches/switch-demo.gif",
+      "sha256": "4cc546797e417dd227fbd6e27d003de8794f8e2bec215de880306fb1e7f411c4",
+      "bytes": 1288822
+    },
+    {
+      "path": "previews/switches/switch-storyboard.png",
+      "sha256": "db83d8588c9cc67c4e631f1c5f51ceed98528b2cf9c0d372c9aea49798f23a61",
+      "bytes": 374931,
+      "width": 1920,
+      "height": 1200
+    }
+  ]
+}
