@@ -1,6 +1,7 @@
 {
   "schema_version": 1,
   "name": "anime-companion-pets",
+  "license": "MIT",
   "asset_version": "2.0.0",
   "description": "四款日漫犬类陪伴宠物：透明精灵图、独立转场图层与动画预览。",
   "generator": "built-in image_gen",
