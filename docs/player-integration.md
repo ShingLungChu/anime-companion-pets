@@ -84,3 +84,5 @@ canvas.addEventListener("peterror", event => console.warn(event.detail.message))
 需要实际交互转场时，应另做播放器，按 `assets/transitions/timeline.json`、`placement.json` 依次组合两只狗、薄荷绿玩具、短袖手部图层。新宠物在中央可见地咬住玩具；旧宠物被第一人称用户摸头后短步告别并淡出。转场结束后，再把新宠物交回正常状态机。仓库保留透明动作条与逐帧 PNG，便于后续实现。
 
 这版示例专注于素材预览与单宠动作复用，没有提供任何平台官方插件、桌面注入、聊天自动监听或后台常驻程序。
+
+仓库另提供 `examples/companion/` 与 `scripts/serve_companion.py` 组成的独立宠物聊天示例，可以连接豆包、Gemini 或 Grok API。它复用本页介绍的播放器，以请求状态驱动动作；启动与配置见[各平台安装与启动示例](installation.md)。

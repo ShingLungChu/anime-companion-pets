@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>和小伙伴聊聊 · Companion Pets</title>
+  <link rel="stylesheet" href="/demo/styles.css">
+  <link rel="stylesheet" href="/companion/styles.css">
+  <script src="/demo/pet-player.js" defer></script>
+  <script src="/companion/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#message">跳到消息输入框</a>
+  <div class="page">
+    <header>
+      <p class="eyebrow">COMPANION PETS / 聊天示例</p>
+      <h1>有个小伙伴，陪你聊聊。</h1>
+      <p id="connection" class="intro" role="status">正在读取连接配置…</p>
+    </header>
+    <main class="chat-layout">
+      <section class="companion" aria-labelledby="pet-title">
+        <h2 id="pet-title">墨墨 · 边牧</h2>
+        <canvas id="pet-canvas" width="384" height="416" role="img" aria-label="墨墨在狗窝里睡觉"></canvas>
+        <p id="pet-status" role="status">在狗窝里休息</p>
+        <label for="pet-choice">选择伙伴</label>
+        <select id="pet-choice">
+          <option value="border-collie">墨墨 · 边牧</option>
+          <option value="schnauzer">胡椒 · 雪纳瑞</option>
+          <option value="golden-retriever">暖暖 · 金毛</option>
+          <option value="husky">冰冰 · 哈士奇</option>
+        </select>
+        <button id="motion" class="secondary" type="button">暂停动画</button>
+        <p class="caption">宠物在本页陪伴你；换伙伴时保留当前对话。</p>
+      </section>
+      <section class="conversation" aria-labelledby="chat-title">
+        <div class="section-heading">
+          <h2 id="chat-title">今天想聊些什么？</h2>
+          <button id="clear" class="secondary" type="button">新对话</button>
+        </div>
+        <div id="messages" role="log" aria-label="对话记录" aria-live="polite" aria-relevant="additions">
+          <p id="empty" class="empty">从一句问候开始吧。对话只保留在当前页面中。</p>
+        </div>
+        <form id="chat-form">
+          <label for="message">你的消息</label>
+          <textarea id="message" name="message" rows="3" maxlength="4000" required aria-describedby="privacy feedback" placeholder="例如：帮我安排今天的学习计划"></textarea>
+          <p id="feedback" role="status" aria-live="polite"></p>
+          <button id="send" class="primary" type="submit" disabled>发送消息</button>
+          <p id="privacy" class="caption">正在确认运行模式…</p>
+        </form>
+      </section>
+    </main>
+    <footer><span>独立宠物界面 · MIT 许可</span><a href="/demo/" target="_blank" rel="noopener">查看完整动画预览</a></footer>
+  </div>
+</body>
+</html>

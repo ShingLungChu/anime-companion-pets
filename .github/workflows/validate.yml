@@ -17,8 +17,14 @@ jobs:
           python-version: '3.13'
       - name: Validate portable asset manifest
         run: python scripts/validate_assets.py
+      - name: Check companion adapters without API calls
+        run: python -m unittest discover -s tests -p "test_companion_*.py"
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
       - name: Check player behavior
         run: node tests/pet-player.cjs
+      - name: Check companion browser script syntax
+        run: node --check examples/companion/app.js
+      - name: Check Bash launcher syntax
+        run: bash -n scripts/start-companion.sh

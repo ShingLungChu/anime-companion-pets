@@ -18,6 +18,8 @@ python -m http.server 8000 --bind 127.0.0.1
 
 ## 项目内容
 
+需要连接豆包、Gemini 或 Grok？参阅 [各平台安装与启动示例](docs/installation.md)。Windows 可先运行 `python scripts/start_companion.py --provider preview` 体验独立宠物聊天页；在线模式会提示填写模型 ID 和 API Key。TRAE 的运行方式及豆包官方插件开发命令也在该文档中。示例不会替换官方客户端的桌宠。
+
 | 内容 | 规格 |
 | --- | --- |
 | 宠物 | 4 款，统一日漫线稿、柔和赛璐璐配色 |
@@ -52,7 +54,7 @@ python -m http.server 8000 --bind 127.0.0.1
 | Gemini | 自建宠物界面连接 Gemini API | Apps Avatar 和企业 Live Avatar 不是本项目的精灵图播放器 |
 | Grok | 自建宠物界面连接 API；Bot 可使用静态头像 | 静态头像上传不等于支持九状态动画或桌面悬浮宠物 |
 
-详见 [平台兼容性核查及官方来源](docs/platform-compatibility.md)，核查日期为 2026-12-02。示例页不接入这些平台，也不发送任何模型请求。
+详见 [平台兼容性核查及官方来源](docs/platform-compatibility.md)，核查日期为 2026-12-02。`demo/` 素材预览不发送模型请求；新增 `examples/companion/` 配合本机 Python 服务可按需连接豆包、Gemini 或 Grok API，具体命令见 [安装与启动指南](docs/installation.md)。
 
 ## 文件结构
 
@@ -64,8 +66,13 @@ assets/
 previews/               # GIF、MP4 和分镜
 sources/                # 生成源图与精简提示词
 demo/                   # 本地浏览器演示与通用播放器
+examples/companion/     # 可连接模型 API 的独立宠物聊天页
 docs/                   # 动作规格、平台核查、播放器接入
 scripts/validate_assets.py
+scripts/serve_companion.py
+scripts/start_companion.py
+scripts/start-companion.ps1
+scripts/start-companion.sh
 asset-manifest.json     # 相对于仓库根目录的资源清单
 ```
 
@@ -81,6 +88,12 @@ python scripts/validate_assets.py
 
 ```sh
 node tests/pet-player.cjs
+```
+
+独立聊天服务的请求校验、路径保护、各平台协议和错误处理使用模拟上游检查，不调用收费 API：
+
+```sh
+python -m unittest discover -s tests -p "test_companion_*.py"
 ```
 
 GitHub Actions 会在提交和拉取请求中运行同一检查。原始设计流程另已完成图集质量和方向检查、十二段视频完整解码以及关键画面复核；这里的便携校验器负责防止资源遗漏和发布过程中发生损坏。
